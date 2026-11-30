@@ -1,25 +1,49 @@
 {
- "generated": 1795998342,
+ "generated": 1796039335,
  "window_hours": 72,
  "jobs": [
   {
+   "key": "workday:General Motors:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
+   "company": "General Motors",
+   "tier": 1,
+   "title": "2027 Summer Intern \u2013 Software Verification Engineer, AV/AI Platform",
+   "location": "Warren, Michigan, United States of America",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
+   "posted": "Posted 6 Days Ago",
+   "first_seen": 1796039335,
+   "last_seen": 1796039335,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000164239489",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) ",
+   "location": "Ovar, pt",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489",
+   "posted": "2026-11-30T08:03:16.955Z",
+   "first_seen": 1796039335,
+   "last_seen": 1796039335,
+   "baseline": false
+  },
+  {
    "key": "workday:Accenture:/job/Amsterdam/Thesis-Internship-AI---Data_R00366919",
+   "baseline": false,
    "company": "Accenture",
+   "first_seen": 1795998342,
+   "last_seen": 1796039335,
+   "location": "",
+   "posted": "Posted 26 Days Ago",
    "tier": 2,
    "title": "Thesis Internship AI & Data",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Thesis-Internship-AI---Data_R00366919",
-   "posted": "Posted 26 Days Ago",
-   "first_seen": 1795998342,
-   "last_seen": 1795998342,
-   "baseline": false
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Thesis-Internship-AI---Data_R00366919"
   },
   {
    "key": "workday:Accenture:/job/Amsterdam/Internship--Digital-Business---Commerce_R00366798",
    "baseline": false,
    "company": "Accenture",
    "first_seen": 1795909460,
-   "last_seen": 1795998342,
+   "last_seen": 1796039335,
    "location": "",
    "posted": "Posted 30+ Days Ago",
    "tier": 2,
@@ -31,7 +55,7 @@
    "baseline": false,
    "company": "GE Aerospace",
    "first_seen": 1795819499,
-   "last_seen": 1795998342,
+   "last_seen": 1796039335,
    "location": "Pomigliano D'Arco",
    "posted": "Posted Today",
    "tier": 2,
@@ -43,24 +67,12 @@
    "baseline": false,
    "company": "Accenture",
    "first_seen": 1795787900,
-   "last_seen": 1795998342,
+   "last_seen": 1796039335,
    "location": "",
    "posted": "Posted 30+ Days Ago",
    "tier": 2,
    "title": "Internship \u2013 Digital Product Strategy",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Internship---Digital-Product-Strategy_R00366491"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000163957035",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1795753099,
-   "last_seen": 1795998342,
-   "location": "An Phuoc Commune, vn",
-   "posted": "2026-11-27T03:02:49.100Z",
-   "tier": 1,
-   "title": "[Bosch HcP \u2013 Internship] Production Process Engineering Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163957035"
   }
  ]
 }
