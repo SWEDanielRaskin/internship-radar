@@ -1,276 +1,276 @@
 {
  "Accenture": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Amentum": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Aptiv": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Blockhouse": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Booz Allen (Detroit)": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "BorgWarner": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Bosch": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 76,
   "ok": true
  },
  "Bose": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "CACI": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Censys": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Cigna": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Continental": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 6,
   "ok": true
  },
  "Cooper Standard": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Corewell Health": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Detroit Lions": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Domino's": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Flex": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "GE Aerospace": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "General Motors": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Geotab": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "HARMAN": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Huntington Bank": {
-  "checked": 1796442014,
-  "error": "HTTP 429",
+  "checked": 1796477254,
+  "error": null,
   "matches": 0,
-  "ok": false
+  "ok": true
  },
  "Johnson Electric": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "KLA": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "MSX International": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Magna": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Mariana Minerals": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "May Mobility": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Medtronic": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Mercedes-Benz R&D North America": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Momentive": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "NOX Metals": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Nissan": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Oshkosh": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "PHINIA": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Plastipak": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Reply": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Rocket Companies": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Slate Auto": {
-  "checked": 1796442014,
-  "error": "HTTP 429",
+  "checked": 1796477254,
+  "error": null,
   "matches": 0,
-  "ok": false
+  "ok": true
  },
  "StockX": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Sun Life": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "TRUMPF": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Torc Robotics": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": null,
   "matches": 0,
   "ok": true
  },
  "Valeo": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
  },
  "Zekelman Industries": {
-  "checked": 1796442014,
-  "error": "HTTP 429",
-  "matches": 0,
-  "ok": false
+  "checked": 1796477254,
+  "error": null,
+  "matches": 12,
+  "ok": true
  },
  "automotiveMastermind (S&P Global)": {
-  "checked": 1796442014,
+  "checked": 1796477254,
   "error": "HTTP 429",
   "matches": 0,
   "ok": false
