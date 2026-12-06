@@ -1,5 +1,5 @@
 {
- "generated": 1796564333,
+ "generated": 1796594146,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,120 +7,12 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1796382335,
-   "last_seen": 1796564333,
+   "last_seen": 1796594146,
    "location": "Timi\u0219oara, TM, ro",
    "posted": "2026-12-04T09:13:51.891Z",
    "tier": 1,
    "title": "Working Student - Data Integration Analyst",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165189311"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164942159",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Ho Chi Minh, vn",
-   "posted": "2026-12-03T02:05:36.750Z",
-   "tier": 1,
-   "title": "[EBS] Embedded Engineer Intern (Matlab/Simulink)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164942159"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164965819",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
-   "posted": "2026-12-03T07:31:30.077Z",
-   "tier": 1,
-   "title": "[SO] IT Security Governance Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164965819"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164983569",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Ho Chi Minh, vn",
-   "posted": "2026-12-03T09:07:32.510Z",
-   "tier": 1,
-   "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164983569"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164986785",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Ho Chi Minh, vn",
-   "posted": "2026-12-03T09:22:27.909Z",
-   "tier": 1,
-   "title": "AI Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164986785"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164987199",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Ho Chi Minh, vn",
-   "posted": "2026-12-03T09:21:38.279Z",
-   "tier": 1,
-   "title": "Embedded Software Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987199"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000164987409",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Ho Chi Minh, vn",
-   "posted": "2026-12-03T09:22:10.867Z",
-   "tier": 1,
-   "title": "DevOps Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987409"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000165018059",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Hanoi, vn",
-   "posted": "2026-12-03T11:53:32.843Z",
-   "tier": 1,
-   "title": "Data Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018059"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000165018169",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Hanoi, vn",
-   "posted": "2026-12-03T11:54:09.000Z",
-   "tier": 1,
-   "title": "[BST] Embedded Software Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018169"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000165066730",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796333744,
-   "last_seen": 1796564333,
-   "location": "Timi\u0219oara, TM, ro",
-   "posted": "2026-12-03T15:10:07.810Z",
-   "tier": 1,
-   "title": "Working Student - Operations Master Data",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165066730"
   }
  ]
 }
