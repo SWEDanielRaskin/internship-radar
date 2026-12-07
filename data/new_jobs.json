@@ -1,30 +1,102 @@
 {
- "generated": 1796614461,
+ "generated": 1796657864,
  "window_hours": 72,
  "jobs": [
   {
-   "key": "smartrecruiters:Bosch:744000165640849",
+   "key": "smartrecruiters:Bosch:744000165773689",
    "company": "Bosch",
    "tier": 1,
-   "title": "[Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux)",
-   "location": "Ho Chi Minh, vn",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165640849",
-   "posted": "2026-12-07T03:00:50.225Z",
-   "first_seen": 1796614461,
-   "last_seen": 1796614461,
+   "title": "Internship in Project Purchasing Engineer",
+   "location": "Tran\u00e5s, J\u00f6nk\u00f6pings l\u00e4n, se",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165773689",
+   "posted": "2026-12-07T14:56:10.766Z",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
    "baseline": false
   },
   {
-   "key": "smartrecruiters:Bosch:744000165189311",
+   "key": "smartrecruiters:Bosch:744000165697419",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "[EPC2] Embedded Software Engineer Intern",
+   "location": "Ho Chi Minh, vn",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165697419",
+   "posted": "2026-12-07T08:59:55.882Z",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000165694465",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "[EPC1] Embedded Software Engineer Intern",
+   "location": "Ho Chi Minh, vn",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165694465",
+   "posted": "2026-12-07T08:59:19.895Z",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000165695734",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "[ETA] Embedded Software Engineer Intern",
+   "location": "Ho Chi Minh, vn",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695734",
+   "posted": "2026-12-07T08:58:16.372Z",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000165666031",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Production Engineering Intern",
+   "location": "Batu Kawan, Penang, my",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165666031",
+   "posted": "2026-12-07T03:48:26.273Z",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "workday:Aptiv:/job/Krakow-Poland/Engineering-Intern---Product-Engineering_J000706451",
+   "company": "Aptiv",
+   "tier": 2,
+   "title": "Engineering Intern - Product Engineering",
+   "location": "Krakow, Poland",
+   "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Krakow-Poland/Engineering-Intern---Product-Engineering_J000706451",
+   "posted": "Posted Today",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "workday:Aptiv:/job/Krakow-Poland/Engineering-Intern_J000705760",
+   "company": "Aptiv",
+   "tier": 2,
+   "title": "Engineering Intern",
+   "location": "Krakow, Poland",
+   "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Krakow-Poland/Engineering-Intern_J000705760",
+   "posted": "Posted Today",
+   "first_seen": 1796657864,
+   "last_seen": 1796657864,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000165640849",
    "baseline": false,
    "company": "Bosch",
-   "first_seen": 1796382335,
-   "last_seen": 1796614461,
-   "location": "Timi\u0219oara, TM, ro",
-   "posted": "2026-12-04T09:13:51.891Z",
+   "first_seen": 1796614461,
+   "last_seen": 1796657864,
+   "location": "Ho Chi Minh, vn",
+   "posted": "2026-12-07T03:00:50.225Z",
    "tier": 1,
-   "title": "Working Student - Data Integration Analyst",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165189311"
+   "title": "[Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165640849"
   }
  ]
 }
