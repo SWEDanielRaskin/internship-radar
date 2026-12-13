@@ -1,5 +1,5 @@
 {
- "generated": 1797143349,
+ "generated": 1797205996,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797032526,
-   "last_seen": 1797143349,
+   "last_seen": 1797205996,
    "location": "Ho Chi Minh, vn",
    "posted": "2026-12-11T09:45:11.972Z",
    "tier": 1,
@@ -19,7 +19,7 @@
    "baseline": false,
    "company": "Bose",
    "first_seen": 1797032526,
-   "last_seen": 1797143349,
+   "last_seen": 1797205996,
    "location": "US, MA - Framingham",
    "posted": "Posted Today",
    "tier": 2,
@@ -31,7 +31,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1796968639,
-   "last_seen": 1797143349,
+   "last_seen": 1797205996,
    "location": "Farmington Hills, MI, us",
    "posted": "2026-12-10T21:22:52.824Z",
    "tier": 1,
@@ -43,7 +43,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1796968639,
-   "last_seen": 1797143349,
+   "last_seen": 1797205996,
    "location": "Clayton, VIC, au",
    "posted": "2026-12-10T23:56:35.692Z",
    "tier": 1,
@@ -55,36 +55,12 @@
    "baseline": false,
    "company": "Continental",
    "first_seen": 1796968639,
-   "last_seen": 1797143349,
+   "last_seen": 1797205996,
    "location": "Singapore, sg",
    "posted": "2026-12-11T05:18:44.737Z",
    "tier": 2,
    "title": "Digital Transformation & Analytics Intern",
    "url": "https://jobs.smartrecruiters.com/Continental/744000166582179"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000166370299",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796898555,
-   "last_seen": 1797143349,
-   "location": "Ho Chi Minh city, vn",
-   "posted": "2026-12-10T04:20:11.057Z",
-   "tier": 1,
-   "title": "Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166370299"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000166377818",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1796898555,
-   "last_seen": 1797143349,
-   "location": "Hemaraj Eastern Seaboard Industrial Estate, RAYONG, th",
-   "posted": "2026-12-10T06:33:33.154Z",
-   "tier": 1,
-   "title": " Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166377818"
   }
  ]
 }
