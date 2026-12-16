@@ -1,25 +1,25 @@
 {
- "generated": 1797404489,
+ "generated": 1797447545,
  "window_hours": 72,
  "jobs": [
   {
    "key": "smartrecruiters:Bosch:744000167364609",
+   "baseline": false,
    "company": "Bosch",
+   "first_seen": 1797404489,
+   "last_seen": 1797447545,
+   "location": "South Jakarta, DKI Jakarta, id",
+   "posted": "2026-12-16T06:22:52.695Z",
    "tier": 1,
    "title": "Sales Data Analyst Intern",
-   "location": "South Jakarta, DKI Jakarta, id",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364609",
-   "posted": "2026-12-16T06:22:52.695Z",
-   "first_seen": 1797404489,
-   "last_seen": 1797404489,
-   "baseline": false
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364609"
   },
   {
    "key": "smartrecruiters:Bosch:744000167179938",
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797338806,
-   "last_seen": 1797404489,
+   "last_seen": 1797447545,
    "location": "M\u00fcnchen, BY, de",
    "posted": "2026-12-15T11:29:23.781Z",
    "tier": 1,
