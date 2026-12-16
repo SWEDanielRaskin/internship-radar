@@ -1,18 +1,30 @@
 {
- "generated": 1797338806,
+ "generated": 1797404489,
  "window_hours": 72,
  "jobs": [
   {
-   "key": "smartrecruiters:Bosch:744000167179938",
+   "key": "smartrecruiters:Bosch:744000167364609",
    "company": "Bosch",
    "tier": 1,
-   "title": "Internship IoT, Software & GenAI",
-   "location": "M\u00fcnchen, BY, de",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167179938",
-   "posted": "2026-12-15T11:29:23.781Z",
-   "first_seen": 1797338806,
-   "last_seen": 1797338806,
+   "title": "Sales Data Analyst Intern",
+   "location": "South Jakarta, DKI Jakarta, id",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364609",
+   "posted": "2026-12-16T06:22:52.695Z",
+   "first_seen": 1797404489,
+   "last_seen": 1797404489,
    "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000167179938",
+   "baseline": false,
+   "company": "Bosch",
+   "first_seen": 1797338806,
+   "last_seen": 1797404489,
+   "location": "M\u00fcnchen, BY, de",
+   "posted": "2026-12-15T11:29:23.781Z",
+   "tier": 1,
+   "title": "Internship IoT, Software & GenAI",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167179938"
   }
  ]
 }
