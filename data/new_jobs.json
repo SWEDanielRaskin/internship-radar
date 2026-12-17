@@ -1,13 +1,37 @@
 {
- "generated": 1797470829,
+ "generated": 1797496431,
  "window_hours": 72,
  "jobs": [
+  {
+   "key": "smartrecruiters:Bosch:744000167596321",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "AI-Native Software Engineering Intern ",
+   "location": "Tran\u00e5s, J\u00f6nk\u00f6pings l\u00e4n, se",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167596321",
+   "posted": "2026-12-17T06:29:30.068Z",
+   "first_seen": 1797496431,
+   "last_seen": 1797496431,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000167591909",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Intern, Workshop Network Development & Digital Excellence",
+   "location": "Singapore, Singapore, sg",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167591909",
+   "posted": "2026-12-17T05:15:15.460Z",
+   "first_seen": 1797496431,
+   "last_seen": 1797496431,
+   "baseline": false
+  },
   {
    "key": "smartrecruiters:Bosch:744000167364609",
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797404489,
-   "last_seen": 1797470829,
+   "last_seen": 1797496431,
    "location": "South Jakarta, DKI Jakarta, id",
    "posted": "2026-12-16T06:22:52.695Z",
    "tier": 1,
@@ -19,7 +43,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797338806,
-   "last_seen": 1797470829,
+   "last_seen": 1797496431,
    "location": "M\u00fcnchen, BY, de",
    "posted": "2026-12-15T11:29:23.781Z",
    "tier": 1,
