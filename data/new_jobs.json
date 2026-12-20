@@ -1,5 +1,5 @@
 {
- "generated": 1797791657,
+ "generated": 1797809990,
  "window_hours": 72,
  "jobs": [
   {
@@ -211,7 +211,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797610881,
-   "last_seen": 1797791657,
+   "last_seen": 1797809990,
    "location": "Ovar, pt",
    "posted": "2026-12-18T11:20:07.671Z",
    "tier": 1,
@@ -223,7 +223,7 @@
    "baseline": false,
    "company": "Continental",
    "first_seen": 1797610881,
-   "last_seen": 1797791657,
+   "last_seen": 1797809990,
    "location": "Hannover, NDS, de",
    "posted": "2026-12-18T08:48:44.295Z",
    "tier": 2,
@@ -235,24 +235,12 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797582379,
-   "last_seen": 1797791657,
+   "last_seen": 1797809990,
    "location": "Ho Chi Minh City, vn",
    "posted": "2026-12-18T07:37:25.374Z",
    "tier": 1,
    "title": "[Bosch R&D \u2013 Internship] Mechanical Design Engineering Intern",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541"
-  },
-  {
-   "key": "workday:Oshkosh:/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1",
-   "baseline": false,
-   "company": "Oshkosh",
-   "first_seen": 1797545589,
-   "last_seen": 1797545589,
-   "location": "Oshkosh, Wisconsin, United States",
-   "posted": "Posted 2 Days Ago",
-   "tier": 3,
-   "title": "Mechanical Engineer Intern",
-   "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1"
   }
  ]
 }
