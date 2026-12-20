@@ -1,5 +1,5 @@
 {
- "generated": 1797770007,
+ "generated": 1797791657,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "baseline": false,
    "company": "Booz Allen (Detroit)",
    "first_seen": 1797743712,
-   "last_seen": 1797743712,
+   "last_seen": 1797791657,
    "location": "El Segundo, CA",
    "posted": "Posted 5 Days Ago",
    "tier": 1,
@@ -19,7 +19,7 @@
    "baseline": false,
    "company": "Booz Allen (Detroit)",
    "first_seen": 1797743712,
-   "last_seen": 1797743712,
+   "last_seen": 1797791657,
    "location": "McLean, VA",
    "posted": "Posted 11 Days Ago",
    "tier": 1,
@@ -31,7 +31,7 @@
    "baseline": false,
    "company": "Booz Allen (Detroit)",
    "first_seen": 1797743712,
-   "last_seen": 1797743712,
+   "last_seen": 1797791657,
    "location": "McLean, VA",
    "posted": "Posted 10 Days Ago",
    "tier": 1,
@@ -211,7 +211,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797610881,
-   "last_seen": 1797770007,
+   "last_seen": 1797791657,
    "location": "Ovar, pt",
    "posted": "2026-12-18T11:20:07.671Z",
    "tier": 1,
@@ -223,7 +223,7 @@
    "baseline": false,
    "company": "Continental",
    "first_seen": 1797610881,
-   "last_seen": 1797770007,
+   "last_seen": 1797791657,
    "location": "Hannover, NDS, de",
    "posted": "2026-12-18T08:48:44.295Z",
    "tier": 2,
@@ -235,7 +235,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797582379,
-   "last_seen": 1797770007,
+   "last_seen": 1797791657,
    "location": "Ho Chi Minh City, vn",
    "posted": "2026-12-18T07:37:25.374Z",
    "tier": 1,
@@ -253,66 +253,6 @@
    "tier": 3,
    "title": "Mechanical Engineer Intern",
    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167642602",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797525625,
-   "last_seen": 1797770007,
-   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
-   "posted": "2026-12-17T10:46:09.631Z",
-   "tier": 1,
-   "title": "[Internship] Digital Engagement & Operations Assistant Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167642602"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167675515",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797525625,
-   "last_seen": 1797770007,
-   "location": "M\u00fcnchen, BY, de",
-   "posted": "2026-12-17T13:50:18.726Z",
-   "tier": 1,
-   "title": "Mandatory Internship in Product Management and Digital Strategy",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167675515"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167685135",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797525625,
-   "last_seen": 1797770007,
-   "location": "Wernau (Neckar), BW, de",
-   "posted": "2026-12-17T14:36:01.071Z",
-   "tier": 1,
-   "title": "Internship in GenAI Knowledge Assistant for Engineering ",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167685135"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167690021",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797525625,
-   "last_seen": 1797770007,
-   "location": "\u0160imanovci, Vojvodina, rs",
-   "posted": "2026-12-17T14:54:01.674Z",
-   "tier": 1,
-   "title": "Production Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167690021"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167698280",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797525625,
-   "last_seen": 1797770007,
-   "location": "Aveiro, pt",
-   "posted": "2026-12-17T15:15:45.781Z",
-   "tier": 1,
-   "title": "Extracurricular Internship: EMC Test engineer (f/m/div.)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167698280"
   }
  ]
 }
