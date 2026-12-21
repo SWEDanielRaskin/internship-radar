@@ -1,30 +1,66 @@
 {
- "generated": 1797832283,
+ "generated": 1797867727,
  "window_hours": 72,
  "jobs": [
   {
-   "key": "smartrecruiters:Bosch:744000168134419",
+   "key": "smartrecruiters:Bosch:744000168250950",
    "company": "Bosch",
    "tier": 1,
-   "title": "[Bosch R&D \u2013 Internship] Product Development Engineering Intern",
-   "location": "Ho Chi Minh City, vn",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168134419",
-   "posted": "2026-12-21T02:56:14.609Z",
-   "first_seen": 1797832283,
-   "last_seen": 1797832283,
+   "title": "AI-Native Software Engineering Intern ",
+   "location": "Tran\u00e5s, J\u00f6nk\u00f6pings l\u00e4n, se",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168250950",
+   "posted": "2026-12-21T14:55:34.682Z",
+   "first_seen": 1797867727,
+   "last_seen": 1797867727,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000168208732",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Internship in Product Management and Digital Strategy",
+   "location": "M\u00fcnchen, BY, de",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168208732",
+   "posted": "2026-12-21T11:04:42.401Z",
+   "first_seen": 1797867727,
+   "last_seen": 1797867727,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000168197530",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Paid Internship in AI Application Team (f/m)",
+   "location": "Warszawa, Wojew\u00f3dztwo mazowieckie, pl",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+   "posted": "2026-12-21T10:05:09.995Z",
+   "first_seen": 1797867727,
+   "last_seen": 1797867727,
    "baseline": false
   },
   {
    "key": "smartrecruiters:Bosch:744000168058164",
+   "baseline": false,
    "company": "Bosch",
+   "first_seen": 1797832283,
+   "last_seen": 1797867727,
+   "location": "An Phuoc Commune, Dong Nai, vn",
+   "posted": "2026-12-21T01:12:52.774Z",
    "tier": 1,
    "title": "[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern",
-   "location": "An Phuoc Commune, Dong Nai, vn",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164",
-   "posted": "2026-12-21T01:12:52.774Z",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164"
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000168134419",
+   "baseline": false,
+   "company": "Bosch",
    "first_seen": 1797832283,
-   "last_seen": 1797832283,
-   "baseline": false
+   "last_seen": 1797867727,
+   "location": "Ho Chi Minh City, vn",
+   "posted": "2026-12-21T02:56:14.609Z",
+   "tier": 1,
+   "title": "[Bosch R&D \u2013 Internship] Product Development Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168134419"
   },
   {
    "key": "workday:Booz Allen (Detroit):/job/El-Segundo-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366",
@@ -235,7 +271,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797610881,
-   "last_seen": 1797832283,
+   "last_seen": 1797867727,
    "location": "Ovar, pt",
    "posted": "2026-12-18T11:20:07.671Z",
    "tier": 1,
@@ -247,24 +283,12 @@
    "baseline": false,
    "company": "Continental",
    "first_seen": 1797610881,
-   "last_seen": 1797832283,
+   "last_seen": 1797867727,
    "location": "Hannover, NDS, de",
    "posted": "2026-12-18T08:48:44.295Z",
    "tier": 2,
    "title": "Internship - Digital Solutions for Cross-Functional R&D-Projects - REF101511D",
    "url": "https://jobs.smartrecruiters.com/Continental/744000167828758"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000167816541",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797582379,
-   "last_seen": 1797832283,
-   "location": "Ho Chi Minh City, vn",
-   "posted": "2026-12-18T07:37:25.374Z",
-   "tier": 1,
-   "title": "[Bosch R&D \u2013 Internship] Mechanical Design Engineering Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541"
   }
  ]
 }
