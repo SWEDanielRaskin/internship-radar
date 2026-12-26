@@ -1,5 +1,5 @@
 {
- "generated": 1798228561,
+ "generated": 1798243895,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798132785,
-   "last_seen": 1798228561,
+   "last_seen": 1798243895,
    "location": "Beograd, rs",
    "posted": "2026-12-24T12:53:18.821Z",
    "tier": 1,
@@ -19,7 +19,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798102689,
-   "last_seen": 1798228561,
+   "last_seen": 1798243895,
    "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
    "posted": "2026-12-24T04:04:08.409Z",
    "tier": 1,
@@ -31,24 +31,12 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1797993172,
-   "last_seen": 1798228561,
+   "last_seen": 1798243895,
    "location": "Singapore, sg",
    "posted": "2026-12-23T02:20:30.724Z",
    "tier": 1,
    "title": "Intern, Sales Excellence Data Analyst",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168674009"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000168589749",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1797975131,
-   "last_seen": 1798228561,
-   "location": "San Francisco, Heredia, cr",
-   "posted": "2026-12-22T17:55:44.608Z",
-   "tier": 1,
-   "title": "IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168589749"
   }
  ]
 }
