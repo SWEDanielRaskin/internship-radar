@@ -1,25 +1,25 @@
 {
- "generated": 1798265351,
+ "generated": 1798291408,
  "window_hours": 72,
  "jobs": [
   {
    "key": "smartrecruiters:Bosch:744000136452010",
+   "baseline": false,
    "company": "Bosch",
+   "first_seen": 1798265351,
+   "last_seen": 1798291408,
+   "location": "Ho Chi Minh City, vn",
+   "posted": "2026-07-08T12:00:31.637Z",
    "tier": 1,
    "title": "[EET] Digital Marketing Intern",
-   "location": "Ho Chi Minh City, vn",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136452010",
-   "posted": "2026-07-08T12:00:31.637Z",
-   "first_seen": 1798265351,
-   "last_seen": 1798265351,
-   "baseline": false
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136452010"
   },
   {
    "key": "smartrecruiters:Bosch:744000168893289",
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798132785,
-   "last_seen": 1798265351,
+   "last_seen": 1798291408,
    "location": "Beograd, rs",
    "posted": "2026-12-24T12:53:18.821Z",
    "tier": 1,
@@ -31,7 +31,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798102689,
-   "last_seen": 1798265351,
+   "last_seen": 1798291408,
    "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
    "posted": "2026-12-24T04:04:08.409Z",
    "tier": 1,
