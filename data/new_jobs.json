@@ -1,5 +1,5 @@
 {
- "generated": 1798291408,
+ "generated": 1798311363,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798265351,
-   "last_seen": 1798291408,
+   "last_seen": 1798311363,
    "location": "Ho Chi Minh City, vn",
    "posted": "2026-07-08T12:00:31.637Z",
    "tier": 1,
@@ -19,7 +19,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798132785,
-   "last_seen": 1798291408,
+   "last_seen": 1798311363,
    "location": "Beograd, rs",
    "posted": "2026-12-24T12:53:18.821Z",
    "tier": 1,
@@ -31,7 +31,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798102689,
-   "last_seen": 1798291408,
+   "last_seen": 1798311363,
    "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
    "posted": "2026-12-24T04:04:08.409Z",
    "tier": 1,
