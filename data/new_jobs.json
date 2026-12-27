@@ -1,5 +1,5 @@
 {
- "generated": 1798378416,
+ "generated": 1798397748,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,24 +7,12 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798265351,
-   "last_seen": 1798378416,
+   "last_seen": 1798397748,
    "location": "Ho Chi Minh City, vn",
    "posted": "2026-07-08T12:00:31.637Z",
    "tier": 1,
    "title": "[EET] Digital Marketing Intern",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136452010"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000168893289",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1798132785,
-   "last_seen": 1798378416,
-   "location": "Beograd, rs",
-   "posted": "2026-12-24T12:53:18.821Z",
-   "tier": 1,
-   "title": "Digital Projects & Analytics Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168893289"
   }
  ]
 }
