@@ -1,13 +1,25 @@
 {
- "generated": 1798415972,
+ "generated": 1798440795,
  "window_hours": 72,
  "jobs": [
+  {
+   "key": "smartrecruiters:Bosch:744000129654279",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "[SO] Intern Software Engineer",
+   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129654279",
+   "posted": "2026-06-02T05:26:26.580Z",
+   "first_seen": 1798440795,
+   "last_seen": 1798440795,
+   "baseline": false
+  },
   {
    "key": "smartrecruiters:Bosch:744000136452010",
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798265351,
-   "last_seen": 1798415972,
+   "last_seen": 1798440795,
    "location": "Ho Chi Minh City, vn",
    "posted": "2026-07-08T12:00:31.637Z",
    "tier": 1,
