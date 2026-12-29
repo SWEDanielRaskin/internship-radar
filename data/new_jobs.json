@@ -1,5 +1,5 @@
 {
- "generated": 1798513319,
+ "generated": 1798548252,
  "window_hours": 72,
  "jobs": [
   {
@@ -13,18 +13,6 @@
    "tier": 1,
    "title": "[SO] Intern Software Engineer",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129654279"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000136452010",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1798265351,
-   "last_seen": 1798513319,
-   "location": "Ho Chi Minh City, vn",
-   "posted": "2026-07-08T12:00:31.637Z",
-   "tier": 1,
-   "title": "[EET] Digital Marketing Intern",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136452010"
   }
  ]
 }
