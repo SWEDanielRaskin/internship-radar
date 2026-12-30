@@ -1,7 +1,31 @@
 {
- "generated": 1798598783,
+ "generated": 1798631884,
  "window_hours": 72,
  "jobs": [
+  {
+   "key": "smartrecruiters:Bosch:744000169357939",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
+   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939",
+   "posted": "2026-12-30T06:14:31.883Z",
+   "first_seen": 1798631884,
+   "last_seen": 1798631884,
+   "baseline": false
+  },
+  {
+   "key": "smartrecruiters:Bosch:744000169352509",
+   "company": "Bosch",
+   "tier": 1,
+   "title": "Internship in International Mobility - Digitalization & Analytics",
+   "location": "Bayan Lepas, Pulau Pinang, my",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352509",
+   "posted": "2026-12-30T02:55:26.547Z",
+   "first_seen": 1798631884,
+   "last_seen": 1798631884,
+   "baseline": false
+  },
   {
    "key": "smartrecruiters:Bosch:744000129654279",
    "baseline": false,
