@@ -1,5 +1,5 @@
 {
- "generated": 1798679223,
+ "generated": 1798709606,
  "window_hours": 72,
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798631884,
-   "last_seen": 1798679223,
+   "last_seen": 1798709606,
    "location": "Bayan Lepas, Pulau Pinang, my",
    "posted": "2026-12-30T02:55:26.547Z",
    "tier": 1,
@@ -19,24 +19,12 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798631884,
-   "last_seen": 1798679223,
+   "last_seen": 1798709606,
    "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
    "posted": "2026-12-30T06:14:31.883Z",
    "tier": 1,
    "title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939"
-  },
-  {
-   "key": "smartrecruiters:Bosch:744000129654279",
-   "baseline": false,
-   "company": "Bosch",
-   "first_seen": 1798440795,
-   "last_seen": 1798440795,
-   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
-   "posted": "2026-06-02T05:26:26.580Z",
-   "tier": 1,
-   "title": "[SO] Intern Software Engineer",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129654279"
   }
  ]
 }
