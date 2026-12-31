@@ -1,25 +1,25 @@
 {
- "generated": 1798739822,
+ "generated": 1798760533,
  "window_hours": 72,
  "jobs": [
   {
    "key": "workday:Booz Allen (Detroit):/job/McLean-VA/Software-Engineer-Intern_R0255712",
+   "baseline": false,
    "company": "Booz Allen (Detroit)",
-   "tier": 1,
-   "title": "Software Engineer Intern",
-   "location": "McLean, VA",
-   "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712",
-   "posted": "Posted 10 Days Ago",
    "first_seen": 1798739822,
    "last_seen": 1798739822,
-   "baseline": false
+   "location": "McLean, VA",
+   "posted": "Posted 10 Days Ago",
+   "tier": 1,
+   "title": "Software Engineer Intern",
+   "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
   },
   {
    "key": "smartrecruiters:Bosch:744000169352509",
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798631884,
-   "last_seen": 1798739822,
+   "last_seen": 1798760533,
    "location": "Bayan Lepas, Pulau Pinang, my",
    "posted": "2026-12-30T02:55:26.547Z",
    "tier": 1,
@@ -31,7 +31,7 @@
    "baseline": false,
    "company": "Bosch",
    "first_seen": 1798631884,
-   "last_seen": 1798739822,
+   "last_seen": 1798760533,
    "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, H\u1ed3 Ch\u00ed Minh, vn",
    "posted": "2026-12-30T06:14:31.883Z",
    "tier": 1,
